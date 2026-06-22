@@ -1,0 +1,37 @@
+<x-app-layout>
+    <x-slot name="header">
+        <h2 class="font-semibold text-xl text-gray-800 leading-tight">
+            Panel de Editor - Gestor de Noticias
+        </h2>
+    </x-slot>
+
+    <div class="py-12">
+        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+            <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
+                <div class="p-6 text-gray-900">
+                    <p class="mb-4">Panel de Editor - Gestor de Noticias</p>
+
+                    <a href="{{ route('admin.notes.index') }}" class="inline-flex items-center px-4 py-2 bg-gray-800 border border-transparent rounded-md font-semibold text-xs text-white uppercase tracking-widest hover:bg-gray-700">
+                        Gestión de notas
+                    </a>
+
+                    <a href="{{ route('admin.notes.create') }}" class="inline-flex items-center px-4 py-2 ml-2 bg-gray-800 border border-transparent rounded-md font-semibold text-xs text-white uppercase tracking-widest hover:bg-gray-700">
+                        Crear nota
+                    </a>
+
+                    <a href="{{ route('admin.scripts.index') }}" class="inline-flex items-center px-4 py-2 ml-2 bg-gray-800 border border-transparent rounded-md font-semibold text-xs text-white uppercase tracking-widest hover:bg-gray-700">
+                        Gestión de guiones
+                    </a>
+
+                    <a href="{{ route('admin.scripts.create') }}" class="inline-flex items-center px-4 py-2 ml-2 bg-gray-800 border border-transparent rounded-md font-semibold text-xs text-white uppercase tracking-widest hover:bg-gray-700">
+                        Crear guion
+                    </a>
+
+                    <a href="{{ route('admin.scripts.workspace') }}" class="inline-flex items-center px-4 py-2 ml-2 bg-gray-800 border border-transparent rounded-md font-semibold text-xs text-white uppercase tracking-widest hover:bg-gray-700">
+                        Panel de guiones
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</x-app-layout>
